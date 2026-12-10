@@ -1,4 +1,7 @@
 {
   "https://yuyu-tei.jp/sell/hocg/card/hbp09/10055": [ [ "2026-09-19T21:10:40.293437519Z", { "y": 50 } ] ],
-  "https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10292": [ [ "2026-12-09T05:20:28.946131986Z", { "y": 500 } ] ]
+  "https://yuyu-tei.jp/sell/hocg/card/promo-hbp10/10292": [
+    [ "2026-12-09T05:20:28.946131986Z", { "y": 500 } ],
+    [ "2026-12-10T09:14:08.309810043Z", { "y": 420 } ]
+  ]
 }
