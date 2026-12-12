@@ -1,4 +1,7 @@
 {
   "https://yuyu-tei.jp/sell/hocg/card/hsd20/10008": [ [ "2026-10-31T00:28:29.958060954Z", { "y": 80 } ] ],
-  "https://yuyu-tei.jp/sell/hocg/card/promo-hsd10/10087": [ [ "2026-12-09T05:20:28.94616067Z", { "y": 580 } ] ]
+  "https://yuyu-tei.jp/sell/hocg/card/promo-hsd10/10087": [
+    [ "2026-12-09T05:20:28.94616067Z", { "y": 580 } ],
+    [ "2026-12-12T10:53:47.935775792Z", { "y": 500 } ]
+  ]
 }
